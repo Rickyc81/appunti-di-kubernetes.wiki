@@ -18,5 +18,6 @@ Tra le sue responsabilità rientrano il monitoring del cluster attraverso l'api-
 Confrontando lo stato del server con il desiderato tramite il manifest identifica eventuali discrepanze e se una discrepanza viene trovata attiva i controller appropriati per far ritornare il cluster allo stato desiderato. (Replication Controller, Endpoints Controller, Namespace Controller, Node Controller, Token Controller, Lease Controller, Service Account Controller)
 
 ### kube-scheduler
+Il Kube Scheduler è un processo che assegna i nodi ai pods, determina quale dei nodi è piu favorevole ad alloggiare un determinato pod in base ai constraints e alle risorse disponibili sul nodo.
 
 ### etcd
