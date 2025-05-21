@@ -1,5 +1,7 @@
 **Descrizione**
 
+![](https://github.com/Rickyc81/appunti-di-kubernetes/blob/main/assets/kubernetes-cluster-architecture.svg)
+
 Kubernetes è un sistema open source che ha come compito principale l'orchestrazione di container, in maniera automatizzata, per eseguire deployments, scalare, e gestire applicazioni containerizzate.
 
 Il sistema è composto essenzialmente da un nodo master e n nodi worker, il o il nodo master è il cervello del sistema, che coordina l'orchestrazione dei container, questo comprende i seguenti componenti.
