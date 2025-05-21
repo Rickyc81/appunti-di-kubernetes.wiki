@@ -25,4 +25,6 @@ Il Kube Scheduler è un processo che assegna i pods ai nodi, determina quale dei
 ### etcd
 E' uno store/database "Chiave-Valore" che immagazzina i dati proveniente dall'Api Server
 
+### cloud-controller-manager
+
 ## _Componenti del Nodo Worker_
