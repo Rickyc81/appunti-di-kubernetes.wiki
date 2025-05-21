@@ -21,3 +21,4 @@ Confrontando lo stato del server con il desiderato tramite il manifest identific
 Il Kube Scheduler è un processo che assegna i pods ai nodi, determina quale dei nodi è piu favorevole ad alloggiare un determinato pod in base ai constraints e alle risorse disponibili sul nodo.
 
 ### etcd
+E' uno store/database "Chiave-Valore" che immagazzina i dati proveniente dall'Api Server
