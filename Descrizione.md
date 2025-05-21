@@ -10,6 +10,7 @@ A lui fanno riferimento tutti i nodi per coordinarsi nell'esecuzione dei contain
 ## _Componenti del Control Plane_
 
 ### kube-apiserver
+E' il componente principale di kubernetes, include una interfaccia API REST e il suo scopo è l'autenticazione, la validazione delle richieste, modifica del db ETCD, fa da tramite tra l'utente e il cluster per la sua gestione.
 
 ### kube-controller-manager
 
