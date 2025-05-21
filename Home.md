@@ -11,20 +11,25 @@ A lui fanno riferimento tutti i nodi per coordinarsi nell'esecuzione dei contain
 
 ## _Componenti del Control Plane_
 
-### kube-apiserver
+### Kube-apiserver
 E' il componente principale di kubernetes, include una interfaccia API REST e il suo scopo è l'autenticazione, la validazione delle richieste, modifica del db ETCD, fa da tramite tra l'utente e il cluster per la sua gestione.
 
-### kube-controller-manager
+### Kube-controller-manager
 E' un processo critico in kubernetes, esso si occupa di mantenere lo stato del cluster.
 Tra le sue responsabilità rientrano il monitoring del cluster attraverso l'api-server, tiene traccia della configurazione corrente dei pods, dei deployments, services...
 Confrontando lo stato del server con il desiderato tramite il manifest identifica eventuali discrepanze e se una discrepanza viene trovata attiva i controller appropriati per far ritornare il cluster allo stato desiderato. (Replication Controller, Endpoints Controller, Namespace Controller, Node Controller, Token Controller, Lease Controller, Service Account Controller)
 
-### kube-scheduler
+### Kube-scheduler
 Il Kube Scheduler è un processo che assegna i pods ai nodi, determina quale dei nodi è piu favorevole ad alloggiare un determinato pod in base ai constraints e alle risorse disponibili sul nodo.
 
-### etcd
+### Etcd
 E' uno store/database "Chiave-Valore" che immagazzina i dati proveniente dall'Api Server
 
-### cloud-controller-manager
+### Cloud-controller-manager
+
+Il CCM si integra con le api-cloud del provider dei servizi cloud, permette lo scaling orizzontale per migliorare la tolleranza al guasto (HA) e migliorare le performance. Dal Cloud Provider possono dipendere i seguenti Controller:
+- Node controller: Verifica col Cloud Provider se il nodo è stato eliminato dal cluster dopo che ha smesso di rispondere
+- Route controller: Configura i percorsi dal cloud alla infrastruttura sottostante
+- Service controller: Crea, aggiorna e cancella load balancer sul cloud provider
 
 ## _Componenti del Nodo Worker_
