@@ -33,3 +33,9 @@ Il CCM si integra con le api-cloud del provider dei servizi cloud, permette lo s
 - Service controller: Crea, aggiorna e cancella load balancer sul cloud provider
 
 ## _Componenti del Nodo Worker_
+
+### Kubelet
+
+### Kube-proxy
+
+### Container-runtime
